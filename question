@@ -1,0 +1,13 @@
+#Task
+
+So i had to create the basic crud app's backend which has the following conditions
+
+1. Register User
+2. Login User
+3. The Password when registered and logged in should be shown in the encrypted format
+4. use jwt for the auth of the user for security purpose.
+5. Database Integration is done on the app using mongo db atlas, taking aws's mumbai server as a service provider.
+
+so i have build this backend with all the question requirements except the jwt tokens, i tried them but i was unable to write them flawlessly and errors were building on top of each other so i decided to give up on them. But all the other fuctionalities run correcetly without any error or bug i have tried to do as much optimisation as possib;le..
+
+-Harshad Nikam,
